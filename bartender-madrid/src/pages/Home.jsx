@@ -60,6 +60,61 @@ export default function Home() {
           </Row>
         </Container>
       </section>
+{/* ====== EXPERIENCIA DESTACADA: FAT CATS MADRID ====== */}
+<section
+  className="section section-dark"
+  style={{
+    background:
+      'linear-gradient(180deg, rgba(0,217,255,0.05), rgba(0,255,170,0.05))',
+    padding: '80px 0',
+  }}
+>
+  <Container>
+    <Row className="align-items-center gy-4">
+      <Col lg={6}>
+        <div
+          className="xp-panel p-4 h-100"
+          style={{
+            background: 'rgba(255,255,255,0.04)',
+            border: '1px solid rgba(0,217,255,0.25)',
+            boxShadow: '0 8px 32px rgba(0,217,255,0.15)',
+          }}
+        >
+          <h3 className="fw-bold text-accent mb-3">
+            Última experiencia — Fat Cats Madrid
+          </h3>
+          <p className="text-muted">
+            En mi última colaboración con <strong>Fat Cats Madrid</strong>,
+            desarrollamos un modelo de carta de coctelería más <strong>rentable, </strong>
+            adaptándolo al perfil del cliente, integrando el concepto de{' '}
+            <strong>comida líquida</strong> dentro de su propuesta gastronómica.
+          </p>
+          <p className="text-muted mb-0">
+            Este proyecto marcó un punto de inflexión: demostramos cómo una carta bien diseñada
+            puede aumentar el margen operativo y reforzar la identidad del local, creando
+            una <em>experiencia coherente entre cocina y coctelería</em>.
+          </p>
+        </div>
+      </Col>
+
+      <Col lg={6}>
+        <div
+          className="rounded"
+          style={{
+            height: '100%',
+            minHeight: 280,
+            backgroundImage: 'url("https://lh3.googleusercontent.com/p/AF1QipN4CIHiIt6z43_SHnIrFJKVYQ04_cCOjbbOZo78=w426-h240-k-no")',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            borderRadius: '16px',
+            border: '1px solid rgba(255,255,255,0.08)',
+            boxShadow: '0 6px 24px rgba(0,0,0,0.25)',
+          }}
+        />
+      </Col>
+    </Row>
+  </Container>
+</section>
 
       {/* ====== EXPERIENCIA mejorada ====== */}
       <section className="section section-alt experience-showcase">
@@ -76,6 +131,7 @@ export default function Home() {
 
           <Row className="g-3 align-items-stretch">
             {[
+              { name: 'Fat-Cats', tag: 'Creacion de carta', desc: 'Rediseño de carta creando nuevas experiencias con comida liquida en el menú dándole un toque más actual y rentable.' },
               { name: 'Manifesto13', tag: 'Alta demanda', desc: 'Creación de cócteles de autor con filosofía 0-Waste y rotación temporal constante de productos frescos.' },
               { name: 'Evranto', tag: 'Apertura total', desc: 'Diseño de la barra, acuerdos con proveedores y carta de cócteles desde cero para una apertura exitosa.' },
               { name: 'StreetXO', tag: 'Ritmo & precisión', desc: 'Servicio a gran volumen con estándares extremos de calidad y creatividad constante.' },
@@ -116,21 +172,39 @@ export default function Home() {
             </Col>
 
             <Col lg={6} className="mt-3">
-              <div className="xp-panel h-100">
-                <blockquote className="mb-0">
-                  <p className="mb-2">
-                    “Raúl optimizó nuestra barra y formó al equipo. La carta nueva elevó el margen y la experiencia de los clientes.”
-                  </p>
-                  <footer className="small text-muted">— Dirección, Fisher’s Madrid</footer>
-                </blockquote>
-              </div>
-            </Col>
+  <div
+    className="xp-panel h-100"
+    style={{
+      background: 'rgba(255,255,255,0.04)',
+      border: '1px solid rgba(0,217,255,0.25)',
+      boxShadow: '0 8px 32px rgba(0,217,255,0.15)',
+      padding: '24px',
+    }}
+  >
+    <h5 className="fw-bold text-accent mb-3">Manifesto13 — Innovación constante</h5>
+    <p className="text-muted">
+      En <strong>Manifesto13</strong> desarrollé un sistema de rotación de carta
+      <strong> trimestral</strong> basado en ingredientes de temporada, manteniendo la oferta siempre fresca,
+      rentable y sorprendente para el cliente habitual.
+    </p>
+    <p className="text-muted">
+      Cada semana diseñábamos un nuevo cóctel experimental, trabajando con técnicas modernas y productos inusuales.
+      Uno de los más destacados fue una reinterpretación de la <em>carbonara</em> en formato líquido:
+      <strong> un cóctel con parmesano infusionado y sirope de pimienta negra</strong>, que se convirtió en un emblema de la propuesta.
+    </p>
+    <p className="text-muted mb-0">
+      Este enfoque experimental y estacional reforzó la identidad del local y permitió mantener un alto
+      nivel de creatividad y fidelización de clientes.
+    </p>
+  </div>
+</Col>
+
           </Row>
 
           <div className="xp-marquee mt-4" aria-hidden="true">
             <div className="xp-marquee-track">
-              {['Manifesto13', 'Evranto', 'StreetXO', "Fisher’s", 'Club Matador', 'Eventos privados', 'Formación in-company']
-                .concat(['Manifesto13', 'Evranto', 'StreetXO', "Fisher’s", 'Club Matador', 'Eventos privados', 'Formación in-company'])
+              {['Formación in-company','Fat-Cats','Manifesto13', 'Evranto', 'StreetXO', "Fisher’s", 'Club Matador', 'Eventos privados']
+                .concat(['Formación in-company','Fat-Cats', 'Manifesto13', 'Evranto', 'StreetXO', "Fisher’s", 'Club Matador', 'Eventos privados'])
                 .map((txt, i) => (
                   <span key={i} className="xp-pill">{txt}</span>
                 ))}
