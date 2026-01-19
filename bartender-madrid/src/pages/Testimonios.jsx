@@ -42,7 +42,41 @@ export default function Testimonios() {
           </Col>
         </Row>
 
-        {/* Lista de testimonios */}
+        {/* Bloque destacado Fat Cats */}
+        <Row className="justify-content-center mb-5">
+          <Col lg={10}>
+            <div 
+              className="p-4"
+              style={{
+                background: 'rgba(255,255,255,0.04)',
+                borderRadius: '18px',
+                border: '1px solid rgba(0,217,255,0.25)',
+                boxShadow: '0 8px 32px rgba(0,217,255,0.15)',
+              }}
+            >
+              <h4 className="fw-bold text-accent mb-3">Fat Cats · Madrid</h4>
+              <blockquote className="text-light mb-3" style={{ fontStyle: 'italic', lineHeight: '1.7' }}>
+                “Cuando Raúl empezó a colaborar con nosotros, nuestra carta necesitaba una vuelta de tuerca.  
+                Queríamos mantener la esencia de Fat Cats —diversión, ritmo y creatividad—, pero darle un enfoque
+                más contemporáneo, más adaptado al cliente actual.  
+                <br /><br />
+                Raúl propuso una visión nueva: trasladar el concepto de <strong>comida líquida</strong> a nuestra barra.  
+                Incorporó ingredientes y técnicas propias de cocina, equilibrando sabor, rentabilidad y velocidad de servicio.  
+                Cada cóctel contaba una historia, conectaba con nuestra carta gastronómica y ofrecía algo distinto
+                sin perder coherencia con la identidad del local.
+                <br /><br />
+                El resultado fue una carta más sólida, más rentable y con un discurso propio.  
+                Hoy nuestros clientes hablan de la experiencia como algo que solo pueden vivir aquí,
+                y en gran parte eso se lo debemos a su trabajo.”
+              </blockquote>
+              <footer className="blockquote-footer text-muted">
+                Propietario · Fat Cats Madrid
+              </footer>
+            </div>
+          </Col>
+        </Row>
+
+        {/* Lista de testimonios (los tres en columnas) */}
         <Row className="gy-4">
           {testimonios.map((t, i) => (
             <Col md={4} key={i}>
