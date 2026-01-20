@@ -139,13 +139,38 @@ export default function Consultoria() {
               </div>
             )}
           </Col>
-          <Col md={6} className="text-center">
-            <img 
-              src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
-              alt="Consultoría de barra"
-              className="img-fluid rounded shadow-lg"
-            />
-          </Col>
+       <Col
+  md={6}
+  className="d-flex justify-content-center justify-content-md-start"
+>
+  <div
+    style={{
+      width: "100%",
+      maxWidth: "520px",
+      marginLeft: "auto",
+      marginRight: "auto",
+      display: "flex",
+      justifyContent: "center",
+      alignItems: "center",
+    }}
+  >
+    <video
+      src="https://res.cloudinary.com/dgjh5d0mq/video/upload/VID-20251201-WA0012_qbszbi.mp4"
+      autoPlay
+      muted
+      loop
+      playsInline
+      style={{
+        width: "100%",
+        height: "auto",
+        maxHeight: "440px",
+        objectFit: "contain", // no recorta
+        borderRadius: "18px",
+      }}
+    />
+  </div>
+</Col>
+
         </Row>
 
         {/* CTA final */}

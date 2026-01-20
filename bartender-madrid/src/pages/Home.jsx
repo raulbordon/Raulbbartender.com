@@ -29,19 +29,25 @@ export default function Home() {
             background: 'conic-gradient(from 180deg, #00d9ff, #00ffaa, #00d9ff)'
           }}
         />
+
         <Container style={{ position: 'relative', zIndex: 1 }}>
           <Row className="align-items-center gy-5">
+
+            {/* ====== BLOQUE TEXTO (SIN TOCAR) ====== */}
             <Col lg={8}>
               <span className="badge text-bg-dark border border-light-subtle mb-3">
                 Raúl Bordón – Bartender & Consultor
               </span>
+
               <h1 className="display-4 fw-bold">
                 Consultoría y formación de coctelería
               </h1>
+
               <p className="lead text-muted mb-4">
                 Carta rentable + operativa ágil + equipo formado. De la idea al servicio, con filosofía
                 <strong> 0-Waste</strong> y <strong>“comida líquida”</strong> para sorprender y fidelizar.
               </p>
+
               <div className="d-flex flex-wrap gap-2 mb-4">
                 <Button as={Link} to="/contacto" size="lg" variant="outline-light">
                   Pedir propuesta
@@ -50,13 +56,40 @@ export default function Home() {
                   Inspiración & Estilo
                 </Button>
               </div>
+
               <div className="d-flex flex-wrap gap-4 text-muted">
-                <span className="d-flex align-items-center"><FaWineGlassAlt className="text-accent me-2" /> Cartas rentables</span>
-                <span className="d-flex align-items-center"><FaCogs className="text-accent me-2" /> Operativa ágil</span>
-                <span className="d-flex align-items-center"><FaChalkboardTeacher className="text-accent me-2" /> Formación efectiva</span>
-                <span className="d-flex align-items-center"><FaLeaf className="text-accent me-2" /> 0-Waste</span>
+                <span className="d-flex align-items-center">
+                  <FaWineGlassAlt className="text-accent me-2" /> Cartas rentables
+                </span>
+                <span className="d-flex align-items-center">
+                  <FaCogs className="text-accent me-2" /> Operativa ágil
+                </span>
+                <span className="d-flex align-items-center">
+                  <FaChalkboardTeacher className="text-accent me-2" /> Formación efectiva
+                </span>
+                <span className="d-flex align-items-center">
+                  <FaLeaf className="text-accent me-2" /> 0-Waste
+                </span>
               </div>
             </Col>
+
+            {/* ====== IMAGEN DERECHA (NUEVA) ====== */}
+            <Col lg={4} className="d-flex justify-content-center justify-content-lg-end">
+         <img
+  src="https://scontent.fmad20-1.fna.fbcdn.net/v/t39.30808-1/616112097_4293101704312918_247835409178741740_n.jpg?stp=c586.426.300.300a_dst-jpg_s200x200_tt6&_nc_cat=102&ccb=1-7&_nc_sid=e99d92&_nc_ohc=2GlrUXOMB8AQ7kNvwHH8Mje&_nc_oc=Adn166aVFodwXlmNQq8M3ajuZd2aW5uBOH9Yl8Bsvr5yw2xLPo43yORkpKKHD51BVzw&_nc_zt=24&_nc_ht=scontent.fmad20-1.fna&_nc_gid=imuF_f4JV-gHtOhFcJHTZw&oh=00_AfpvDlKUs5u3tujiNMzMFKyhDAp_HpYhVuMeT7ObvKlXOQ&oe=69759150"
+  alt="Raúl Bordón"
+  style={{
+    width: '240px',
+    height: '240px',
+    borderRadius: '50%',
+    objectFit: 'cover',
+    backgroundColor: '#000', // evita halos blancos residuales
+    boxShadow: '0 12px 40px rgba(0,0,0,0.4)'
+  }}
+/>
+
+            </Col>
+
           </Row>
         </Container>
       </section>
