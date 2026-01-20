@@ -19,14 +19,37 @@ export default function InspiracionEstilo() {
 
         {/* Bloque principal con imagen y texto */}
         <Row className="align-items-center mb-5 gy-4">
-          <Col md={6}>
-            <img
-              src="https://lasmanosenlamesa.es/wp-content/uploads/2025/02/Fresas-con-Nata.png" // tu imagen original
-              alt="Cóctel sostenible"
-              className="img-fluid rounded shadow-lg"
-              style={{ objectFit: "cover", maxHeight: "400px" }}
-            />
-          </Col>
+   <Col
+  md={6}
+  className="d-flex justify-content-center justify-content-md-start"
+>
+  <div
+    style={{
+      width: "100%",
+      maxWidth: "520px",
+      marginLeft: "auto",
+      marginRight: "auto",
+      display: "flex",
+      justifyContent: "center",
+      alignItems: "center",
+    }}
+  >
+    <img
+      src="https://scontent.fmad20-1.fna.fbcdn.net/v/t39.30808-6/617013170_4293106224312466_8703836753923655397_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=102&ccb=1-7&_nc_sid=127cfc&_nc_ohc=sHuld7NCnxAQ7kNvwE8a-Ut&_nc_oc=AdkpJAhkYs0hSl2F1iXHshxE3J6bss1xslT6wXXXpQCbl2w9oMrVVV07mEiHnyxICY0&_nc_zt=23&_nc_ht=scontent.fmad20-1.fna&_nc_gid=0Zo2XEB8zj--5kNNoCveEg&oh=00_AfopVkEAPviZbW1XPRiuW2mGEj7vQ25T8lss21_xsrAzdA&oe=69758041"
+      alt="Cóctel sostenible"
+      style={{
+        width: "100%",
+        height: "auto",
+        maxHeight: "440px",
+        objectFit: "contain", // no recorta
+        borderRadius: "18px", // solo suaviza esquinas
+      }}
+    />
+  </div>
+</Col>
+
+
+
           <Col md={6}>
             <h4 className="mb-3 text-light">Cero desperdicio con sabor</h4>
             <p className="text-muted">

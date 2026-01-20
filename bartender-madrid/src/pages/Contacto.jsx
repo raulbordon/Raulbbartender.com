@@ -1,5 +1,5 @@
-import { Container, Row, Col, Form, Button } from 'react-bootstrap'
-import { FaPhoneAlt, FaEnvelope, FaInstagram } from 'react-icons/fa'
+import { Container, Row, Col, Button } from 'react-bootstrap'
+import { FaEnvelope, FaInstagram, FaPhoneAlt } from 'react-icons/fa'
 
 export default function Contacto() {
   return (
@@ -7,86 +7,113 @@ export default function Contacto() {
       className="section-dark"
       style={{
         background: 'linear-gradient(135deg, rgba(0,217,255,0.05), rgba(0,255,170,0.05))',
-        padding: '60px 0'
+        padding: '100px 0'
       }}
     >
       <Container>
+
         {/* Encabezado */}
-        <Row className="text-center mb-5">
-          <Col>
-            <h2 className="fw-bold">Contacto</h2>
-            <p className="text-muted">
-              Pide presupuesto, consulta disponibilidad o plantea tu idea para llevarla a la barra.
+        <Row className="mb-5">
+          <Col md={8}>
+            <h2 className="fw-bold mb-3">Hablemos de tu barra</h2>
+            <p className="text-muted fs-5">
+              Si tienes una idea, una apertura en mente o simplemente quieres mejorar la rentabilidad
+              de tu barra, el primer paso es una conversación directa.
             </p>
           </Col>
         </Row>
 
         {/* Contenido */}
-        <Row className="gy-5">
-          {/* Formulario */}
-          <Col md={6}>
-            <div
-              className="p-4"
+        <Row className="align-items-center gy-5">
+
+          {/* Imagen */}
+          <Col
+            md={5}
+            className="d-flex justify-content-center justify-content-md-start"
+          >
+            <img
+              src="https://media.licdn.com/dms/image/v2/D4D03AQHqSO9yva_88g/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1713177755863?e=1770249600&v=beta&t=mUFmKkGrIEfDliIeMr8yWtob1Z50LUowSPLBZA-ocJ4"
+              alt="Raúl Bordón – Bartender & Consultor"
               style={{
-                background: 'rgba(255,255,255,0.03)',
-                borderRadius: '16px',
-                boxShadow: '0 4px 20px rgba(0,0,0,0.1)'
+                width: '360px',
+                maxWidth: '100%',
+                height: 'auto',
+                objectFit: 'contain',
+                borderRadius: '28px',
+                boxShadow: '0 14px 50px rgba(0,0,0,0.4)'
               }}
-            >
-              <Form>
-                <Form.Group className="mb-3">
-                  <Form.Label className="text-light">Nombre</Form.Label>
-                  <Form.Control type="text" placeholder="Tu nombre" />
-                </Form.Group>
-                <Form.Group className="mb-3">
-                  <Form.Label className="text-light">Email</Form.Label>
-                  <Form.Control type="email" placeholder="tu@email.com" />
-                </Form.Group>
-                <Form.Group className="mb-4">
-                  <Form.Label className="text-light">Mensaje</Form.Label>
-                  <Form.Control as="textarea" rows={4} placeholder="Cuéntame tu proyecto" />
-                </Form.Group>
-                <Button variant="outline-light" size="lg" type="submit" style={{ width: '100%' }}>
-                  Enviar mensaje
-                </Button>
-              </Form>
-            </div>
+            />
           </Col>
 
-          {/* Información de contacto */}
-          <Col md={6} className="d-flex flex-column justify-content-center">
-            <div className="mb-4">
-              <h4 className="fw-bold text-light mb-3">Datos de contacto</h4>
-              <p className="text-muted">
-                Si prefieres, puedes escribirme o seguirme en redes directamente:
+          {/* Texto + CTA */}
+          <Col md={7}>
+            <div className="ps-md-4">
+
+              <h4 className="fw-bold text-light mb-3">
+                Soy Raúl Bordón
+              </h4>
+
+              <p className="text-muted mb-3">
+                Bartender y consultor especializado en cartas de autor, optimización de costes
+                y formación de equipos orientados a resultados reales.
               </p>
-            
-              <p className="mb-2">
-                <FaEnvelope className="text-accent me-2" />
-                <a href="mailto:raulbbartendedr@hotmail.com" className="text-light text-decoration-none">
-                  raulbbartendedr@hotmail.com
+
+              <p className="text-muted mb-4">
+                Trabajo de forma cercana y honesta, adaptándome a cada proyecto:
+                desde una asesoría puntual hasta el desarrollo completo de una propuesta.
+              </p>
+
+              {/* CTA principal */}
+              <div
+                className="p-4 mb-4"
+                style={{
+                  background: 'rgba(255,255,255,0.04)',
+                  borderRadius: '16px',
+                  boxShadow: '0 6px 24px rgba(0,0,0,0.25)'
+                }}
+              >
+                <p className="text-light fw-semibold mb-2">
+                  ¿Hablamos ahora?
+                </p>
+
+                <a
+                  href="tel:615959168"
+                  className="d-flex align-items-center text-decoration-none text-light mb-2"
+                  style={{ fontSize: '1.2rem' }}
+                >
+                  <FaPhoneAlt className="text-accent me-2" />
+                  615 959 168
                 </a>
-              </p>
-              <p>
-                <FaInstagram className="text-accent me-2" />
+
+                <p className="text-muted mb-0">
+                  Una llamada rápida suele ahorrar semanas de dudas.
+                </p>
+              </div>
+
+              {/* Otros contactos */}
+              <div className="d-flex flex-wrap gap-3">
+                <a
+                  href="mailto:raulbbartendedr@hotmail.com"
+                  className="btn btn-outline-light d-flex align-items-center gap-2"
+                >
+                  <FaEnvelope />
+                  Email
+                </a>
+
                 <a
                   href="https://www.instagram.com/raulbbartender"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-light text-decoration-none"
+                  className="btn btn-outline-light d-flex align-items-center gap-2"
                 >
-                  @raulbbartender
+                  <FaInstagram />
+                  Instagram
                 </a>
-              </p>
-            </div>
-            <div>
-              <h4 className="fw-bold text-light mb-3">¿Por qué contactarme?</h4>
-              <p className="text-muted">
-                Más de 4 años creando experiencias únicas, cartas de autor y formaciones especializadas en coctelería
-                sostenible. Desde la idea hasta el servicio final.
-              </p>
+              </div>
+
             </div>
           </Col>
+
         </Row>
       </Container>
     </section>

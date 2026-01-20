@@ -199,3 +199,33 @@ p {
 }
 .insta-btn:hover{ transform: translateY(-1px); filter:brightness(1.05); }
 .insta-icon{ width:18px; height:18px; display:block; }
+/* ===== NAVBAR FONDO SOLIDO COHERENTE ===== */
+.custom-navbar {
+  background: rgba(28, 30, 33, 0.92); /* mismo tono base del site */
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+
+/* Evita transparencias raras de Bootstrap */
+.custom-navbar.navbar-dark {
+  background-color: rgba(28, 30, 33, 0.92);
+}
+/* ===== LOGO NAVBAR (R GRANDE, SIN FONDO) ===== */
+.navbar-logo {
+  width: 72px;              /* 👈 R más grande */
+  height: 72px;
+  object-fit: cover;
+  object-position: 12% center; /* recorte agresivo para que la R mande */
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Ajuste fino en móvil */
+@media (max-width: 768px) {
+  .navbar-logo {
+    width: 56px;
+    height: 56px;
+  }
+}

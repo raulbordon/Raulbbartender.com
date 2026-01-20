@@ -28,9 +28,22 @@ export default function App() {
       {/* Navbar */}
       <Navbar expand="lg" className="custom-navbar sticky-top" variant="dark">
         <Container>
-          <Navbar.Brand as={NavLink} to="/" className="fw-bold brand-accent">
-            {me.brand}
-          </Navbar.Brand>
+<Navbar.Brand
+  as={NavLink}
+  to="/"
+  className="d-flex align-items-center"
+  style={{ padding: 0 }}
+>
+  <img
+    src="https://res.cloudinary.com/dgjh5d0mq/image/upload/v1768936102/rr_swidkz.png"
+    alt="Raúl Bordón"
+    className="navbar-logo"
+  />
+</Navbar.Brand>
+
+
+
+
 
           <Navbar.Toggle aria-controls="main-nav" className="custom-toggler" />
           <Navbar.Collapse id="main-nav">

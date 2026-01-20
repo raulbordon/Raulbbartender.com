@@ -47,7 +47,7 @@ export default function Formaciones() {
       {/* Hero con imagen */}
       <section
         style={{
-          background: `url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat`,
+          background: `url('https://www.guiarepsol.com/content/dam/repsol-guia/contenidos-imagenes/viajar/nos-gusta/donde-estudiar-cocteleria/gr-cms-media-featured_images-none-ec5e3276-b0eb-4197-9216-49048b8028dd-02basque.jpg') center/cover no-repeat`,
           padding: '140px 0 100px',
           position: 'relative',
           color: 'white'
@@ -70,7 +70,7 @@ export default function Formaciones() {
           <Row className="text-center">
             <Col md={{ span: 8, offset: 2 }}>
               <div className={`fade-in ${fadeIn ? 'show' : ''}`}>
-                <h1 className="fw-bold display-4">Formaciones para Equipos de Barra</h1>
+                <h1 className="fw-bold display-4">Formaciones para Equipos de Hostelería</h1>
                 <p className="lead">
                   Entrenamientos prácticos y efectivos para que tu equipo alcance un nuevo nivel en técnica, velocidad y creatividad.  
                   He creado más de <strong>250 cócteles</strong>, diseñado <strong>20 cartas</strong> y formado <strong>3 equipos completos</strong>.
