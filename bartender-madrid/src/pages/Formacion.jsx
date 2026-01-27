@@ -1,142 +1,103 @@
-import { Container, Row, Col, Button } from 'react-bootstrap'
-import { FaChalkboardTeacher, FaUsers, FaClipboardList, FaBolt, FaGlassMartiniAlt, FaBookOpen } from 'react-icons/fa'
-import { useEffect, useState } from 'react'
+import { Container, Button } from 'react-bootstrap'
+import { Link } from 'react-router-dom'
 
-export default function Formaciones() {
-  const [fadeIn, setFadeIn] = useState(false)
-
-  useEffect(() => {
-    setTimeout(() => setFadeIn(true), 200)
-  }, [])
-
-  const modulos = [
-    {
-      icon: <FaChalkboardTeacher size={40} className="text-accent" />,
-      titulo: 'Formación práctica in-company',
-      desc: 'Entreno a tu equipo en su propio entorno, aplicando técnicas modernas adaptadas a vuestra carta.',
-    },
-    {
-      icon: <FaClipboardList size={40} className="text-accent" />,
-      titulo: 'Estandarización de procesos',
-      desc: 'Protocolos claros, mise en place eficiente y control de calidad para una barra que fluye.',
-    },
-    {
-      icon: <FaBolt size={40} className="text-accent" />,
-      titulo: 'Velocidad y rendimiento',
-      desc: 'Técnicas para reducir tiempos de servicio y aumentar la producción manteniendo calidad.',
-    },
-    {
-      icon: <FaGlassMartiniAlt size={40} className="text-accent" />,
-      titulo: 'Creatividad rentable',
-      desc: 'Crea cócteles atractivos, fáciles de ejecutar y con márgenes óptimos para tu negocio.',
-    },
-    {
-      icon: <FaUsers size={40} className="text-accent" />,
-      titulo: 'Trabajo en equipo',
-      desc: 'Refuerza comunicación y cohesión para mejorar ambiente y eficiencia.',
-    },
-    {
-      icon: <FaBookOpen size={40} className="text-accent" />,
-      titulo: 'Historia y cultura de la coctelería',
-      desc: 'Conoce el origen de los cócteles clásicos, la evolución de las tendencias y el impacto cultural de las bebidas en la gastronomía.',
-    },
-  ]
-
+export default function Formacion() {
   return (
     <>
-      {/* Hero con imagen */}
-      <section
-        style={{
-          background: `url('https://www.guiarepsol.com/content/dam/repsol-guia/contenidos-imagenes/viajar/nos-gusta/donde-estudiar-cocteleria/gr-cms-media-featured_images-none-ec5e3276-b0eb-4197-9216-49048b8028dd-02basque.jpg') center/cover no-repeat`,
-          padding: '140px 0 100px',
-          position: 'relative',
-          color: 'white'
-        }}
-      >
-        {/* Capa oscura */}
-        <div
-          style={{
-            position: 'absolute',
-            top: 0,
-            left: 0,
-            width: '100%',
-            height: '100%',
-            background: 'rgba(0,0,0,0.5)',
-            zIndex: 0
-          }}
-        ></div>
-
-        <Container style={{ position: 'relative', zIndex: 1 }}>
-          <Row className="text-center">
-            <Col md={{ span: 8, offset: 2 }}>
-              <div className={`fade-in ${fadeIn ? 'show' : ''}`}>
-                <h1 className="fw-bold display-4">Formaciones para Equipos de Hostelería</h1>
-                <p className="lead">
-                  Entrenamientos prácticos y efectivos para que tu equipo alcance un nuevo nivel en técnica, velocidad y creatividad.  
-                  He creado más de <strong>250 cócteles</strong>, diseñado <strong>20 cartas</strong> y formado <strong>3 equipos completos</strong>.
-                </p>
-              </div>
-            </Col>
-          </Row>
+      {/* APERTURA */}
+      <section className="section">
+        <Container>
+          <p className="text-muted fs-5">
+            Entiendo la formación como una herramienta para ordenar criterio,
+            mejorar técnica y tomar mejores decisiones en barra. No como una
+            acumulación de recetas, sino como una base sólida sobre la que
+            trabajar con más seguridad y coherencia.
+          </p>
         </Container>
       </section>
 
-      {/* Contenido principal */}
-      <section
-        className="section-dark"
-        style={{
-          background: 'linear-gradient(135deg, rgba(0,217,255,0.05), rgba(0,255,170,0.05))',
-          padding: '60px 0'
-        }}
-      >
+      {/* FORMACIÓN EN SERVICIO REAL */}
+      <section className="section section-alt">
         <Container>
-          <Row className="gy-4">
-            {modulos.map((m, i) => (
-              <Col md={4} key={i} className="text-center">
-                <div
-                  className="p-4 h-100 service-card"
-                  style={{
-                    background: 'rgba(255,255,255,0.03)',
-                    borderRadius: '16px',
-                    boxShadow: '0 4px 20px rgba(0,0,0,0.1)',
-                    transition: 'transform 0.3s ease, box-shadow 0.3s ease'
-                  }}
-                >
-                  <div className="mb-3">{m.icon}</div>
-                  <h5 className="fw-semibold">{m.titulo}</h5>
-                  <p className="text-muted">{m.desc}</p>
-                </div>
-              </Col>
-            ))}
-          </Row>
+          <p className="text-muted">
+            La formación parte siempre del contexto real del servicio. Ritmo,
+            presión, volumen y operativa diaria condicionan cómo se trabaja
+            detrás de una barra, y la técnica solo tiene sentido cuando se
+            adapta a esa realidad.
+          </p>
 
-          <Row className="text-center mt-5">
-            <Col>
-              <h4 className="fw-bold mb-3">¿Quieres que tu equipo marque la diferencia?</h4>
-              <Button href="/contacto" size="lg" variant="outline-light">
-                Solicitar formación
-              </Button>
-            </Col>
-          </Row>
+          <p className="text-muted">
+            Se trabaja sobre organización, mise en place, estandarización y
+            comprensión del producto. El objetivo no es que el equipo “sepa más”,
+            sino que ejecute mejor, con consistencia y criterio.
+          </p>
         </Container>
+      </section>
 
-        <style>{`
-          .service-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
-          }
+      {/* DESARROLLO INDIVIDUAL */}
+      <section className="section">
+        <Container>
+          <p className="text-muted">
+            A nivel individual, la formación está pensada para bartenders y
+            profesionales de hostelería que quieren avanzar sin atajos.
+            Personas que ya están en barra y necesitan entender el porqué
+            detrás de cada decisión.
+          </p>
 
-          .fade-in {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 1s ease, transform 1s ease;
-          }
+          <p className="text-muted">
+            Se trabajan fundamentos de coctelería clásica y moderna, procesos
+            creativos, destilados, licores y vinos de Jerez, siempre desde una
+            aplicación práctica y trasladable al día a día.
+          </p>
+        </Container>
+      </section>
 
-          .fade-in.show {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        `}</style>
+      {/* ESCUELAS, MARCAS Y CONTEXTO PROFESIONAL */}
+      <section className="section section-alt">
+        <Container>
+          <p className="text-muted">
+            También colaboro con escuelas privadas, programas no reglados y
+            marcas que buscan una formación conectada con la realidad actual
+            del sector. Contenidos actualizados, casos reales y lenguaje
+            profesional.
+          </p>
+
+          <p className="text-muted">
+            El enfoque es complementario: aportar visión y criterio desde la
+            experiencia en activo, sin sustituir ni solapar el trabajo
+            estructural de centros o marcas.
+          </p>
+        </Container>
+      </section>
+
+      {/* RESULTADO */}
+      <section className="section">
+        <Container>
+          <p className="text-muted">
+            El resultado es una forma distinta de trabajar: decisiones más
+            claras, mejor ejecución, mayor comprensión del producto y una
+            actitud más profesional en barra.
+          </p>
+
+          <p className="text-muted">
+            La formación no pretende cerrar procesos, sino abrir una base
+            sólida sobre la que seguir creciendo.
+          </p>
+        </Container>
+      </section>
+
+      {/* CTA */}
+      <section className="section section-alt">
+        <Container>
+          <p className="mb-3">
+            Si crees que la formación puede aportar valor a tu equipo,
+            a tu proyecto o a tu programa educativo, podemos hablar.
+          </p>
+
+          <Button as={Link} to="/contacto" variant="outline-light">
+            Contactar
+          </Button>
+        </Container>
       </section>
     </>
   )

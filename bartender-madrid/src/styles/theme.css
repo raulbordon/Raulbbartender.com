@@ -1,0 +1,21 @@
+/* ======================================================
+   THEME.CSS
+   Identidad visual · Colores Bordón®
+   ====================================================== */
+
+:root {
+  /* Fondos */
+  --color-bg: #0f0f0f;            /* negro principal */
+  --color-bg-soft: #151515;       /* negro elevado / secciones alternas */
+
+  /* Texto */
+  --color-text: #eaeaea;          /* texto principal */
+  --color-text-muted: #9a9a9a;    /* texto secundario */
+
+  /* Acento */
+  --color-accent: #c9a24d;        /* dorado Bordón® */
+  --color-accent-soft: rgba(201, 162, 77, 0.15);
+
+  /* Bordes y líneas */
+  --color-border: rgba(255, 255, 255, 0.08);
+}
